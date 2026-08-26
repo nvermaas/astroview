@@ -53,8 +53,11 @@ export function NavigationBar() {
 
                 <Nav.Link as={NavLink} to="/aladin">Aladin</Nav.Link>
                 <Nav.Link as={NavLink} to="/cutouts">Cutouts</Nav.Link>
+
+{/*
                 <Nav.Link target="_blank" href={STARCHARTS_URL}>Starcharts</Nav.Link>
                 <Nav.Link target="_blank" href={EXOPLANETS_URL}>Exoplanets</Nav.Link>
+ */}
                 <Nav.Link target="_blank" href={ASTROBASE_URL}>AstroBase</Nav.Link>
                 &nbsp;
 
