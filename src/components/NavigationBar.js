@@ -1,9 +1,8 @@
 import React from 'react';
-import { Container } from 'react-bootstrap';
 import { Navbar, Nav } from 'react-bootstrap';
 import logo from '../assets/logo.ico';
 import { useGlobalReducer } from '../contexts/GlobalContext';
-import { NavLink, Link } from "react-router-dom"
+import { NavLink } from "react-router-dom"
 
 import {ASTROBASE_URL, ALADIN_STARCHARTS_URL, EXOPLANETS_URL} from '../utils/skyserver'
 import AuthControl from "./auth/authControl";
@@ -54,10 +53,11 @@ export function NavigationBar() {
                 <Nav.Link as={NavLink} to="/aladin">Aladin</Nav.Link>
                 <Nav.Link as={NavLink} to="/cutouts">Cutouts</Nav.Link>
 
-{/*
+
                 <Nav.Link target="_blank" href={STARCHARTS_URL}>Starcharts</Nav.Link>
+                {/*
                 <Nav.Link target="_blank" href={EXOPLANETS_URL}>Exoplanets</Nav.Link>
- */}
+*/}
                 <Nav.Link target="_blank" href={ASTROBASE_URL}>AstroBase</Nav.Link>
                 &nbsp;
 
