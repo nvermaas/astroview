@@ -4,7 +4,7 @@ import { Button, Modal } from "react-bootstrap";
 import { useGlobalReducer } from '../../contexts/GlobalContext';
 
 import LoadingSpinner from '../../components/LoadingSpinner';
-import { STATUS, SHOW_SPLASH } from '../../reducers/GlobalStateReducer';
+import { SHOW_SPLASH } from '../../reducers/GlobalStateReducer';
 
 import logo from '../../assets/logo.ico';
 import splash1 from '../../assets/splash1.jpg';

@@ -2,7 +2,7 @@ import React from 'react';
 import { Button } from 'react-bootstrap';
 import { useLocation } from "react-router-dom"
 import { useGlobalReducer } from '../../contexts/GlobalContext';
-import { RELOAD, REFRESH } from '../../reducers/GlobalStateReducer'
+import { RELOAD } from '../../reducers/GlobalStateReducer'
 
 import { getQualityIcon } from '../../utils/styling'
 import { ASTROBASE_URL } from '../../utils/skyserver'

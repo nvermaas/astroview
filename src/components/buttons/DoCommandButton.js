@@ -2,7 +2,6 @@ import React from 'react';
 import { Button, Alert } from 'react-bootstrap';
 import { useLocation } from "react-router-dom"
 import { useGlobalReducer } from '../../contexts/GlobalContext';
-import { RELOAD, REFRESH } from '../../reducers/GlobalStateReducer'
 
 import { getCommandIcon } from '../../utils/styling'
 

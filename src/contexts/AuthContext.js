@@ -1,5 +1,5 @@
 import React, {createContext, useContext, useState} from 'react';
-import { getCookie, getSessionId, getJSessionId } from "../utils/getCookie";
+import { getCookie } from "../utils/getCookie";
 
 export const AuthContext = createContext();
 

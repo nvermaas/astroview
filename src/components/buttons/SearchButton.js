@@ -2,7 +2,6 @@ import React from 'react';
 import { Form, FormControl, Button } from 'react-bootstrap';
 import { useGlobalReducer } from '../../contexts/GlobalContext';
 import { useLocation } from "react-router-dom"
-import { ResetFilters } from '../ButtonBar'
 
 import {
     SET_OBSERVATION_PAGE,
