@@ -30,7 +30,10 @@
     "production": [
       ">0.2%",
       "not dead",
-      "not op_mini all"
+      "not op_mini all",
+      "not op_mini all",
+      "not opera > 0",
+      "not op_mob > 0"
     ],
     "development": [
       "last 1 chrome version",
