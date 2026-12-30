@@ -203,7 +203,7 @@ function Main () {
                 </Switch>
             </div>
 
-            <footer><small> (C) 2026 - Nico Vermaas - version 6 Dec 2026</small></footer>
+            <footer><small> (C) 2026 - Nico Vermaas - version 30 Dec 2026 - 12:22 </small></footer>
             </Container>
         </Router>
     );
